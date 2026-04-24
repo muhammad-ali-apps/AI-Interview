@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Interview Coach
 
 AI-powered technical interview practice app built with Flutter. Uses Google Gemini to simulate realistic interview sessions with real-time feedback.
@@ -56,3 +57,7 @@ flutter run --dart-define=AI_API_KEY=YOUR_KEY_HERE
 - **Local Storage**: Hive (plain classes, no freezed)
 - **DI**: get_it
 - **Widgets**: HookWidget (flutter_hooks)
+=======
+# AI-Interview
+AI-powered technical interview practice app built with Flutter. Uses Google Gemini to simulate real interview sessions with instant feedback. Supports multiple topics, difficulty levels, customizable sessions, AI scoring, strengths/gaps analysis, and local history via Hive with clean BLoC architecture.
+>>>>>>> a4d6a37c96ca38a4b09491eed39ee532aa02506d
